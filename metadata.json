@@ -1,0 +1,6 @@
+{
+  "name": "ZB Trade Journal",
+  "description": "Stable, fully working, production-ready cryptocurrency trading journal with live market rates, visual analysis, local SQLite database, auto calculations, and Gemini AI. Built in premium gold and dark glassmorphic layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
